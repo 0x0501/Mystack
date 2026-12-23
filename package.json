@@ -43,7 +43,7 @@
 		"@better-auth/drizzle-adapter": "1.7.25",
 		"@better-auth/oauth-provider": "1.7.25",
 		"@better-auth/passkey": "1.7.25",
-		"@cloudflare/vite-plugin": "^1.67.0",
+		"@cloudflare/vite-plugin": "^2.2.0",
 		"@marsidev/react-turnstile": "^1.7.0",
 		"@react-email/components": "^1.0.12",
 		"@t3-oss/env-core": "^0.13.10",
