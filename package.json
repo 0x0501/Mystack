@@ -39,7 +39,7 @@
 		"seed:local": "bun scripts/seed-local.ts"
 	},
 	"dependencies": {
-		"@base-ui/react": "^1.9.0",
+		"@base-ui/react": "^1.10.0",
 		"@better-auth/drizzle-adapter": "1.7.25",
 		"@better-auth/oauth-provider": "1.7.25",
 		"@better-auth/passkey": "1.7.25",
@@ -62,35 +62,35 @@
 		"pg": "^8.23.1",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"react-email": "6.11.20",
+		"react-email": "6.11.21",
 		"tailwindcss": "^4.3.5",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
 		"@inlang/paraglide-js": "^3.5.1",
-		"@playwright/test": "^1.66.0",
-		"@react-email/ui": "6.11.20",
+		"@playwright/test": "^1.66.1",
+		"@react-email/ui": "6.11.21",
 		"@rolldown/plugin-babel": "^0.3.2",
 		"@tailwindcss/typography": "^0.5.16",
 		"@tanstack/devtools-vite": "0.8.7",
 		"@tanstack/router-cli": "1.168.2",
-		"@testcontainers/postgresql": "^12.2.2",
+		"@testcontainers/postgresql": "^12.2.3",
 		"@testing-library/dom": "^10.4.2",
 		"@testing-library/react": "^16.3.3",
 		"@types/node": "^26.6.12",
 		"@types/pg": "^8.23.1",
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6.3.1",
 		"babel-plugin-react-compiler": "^1.0.0",
 		"dotenv": "^18.0.10",
-		"jsdom": "^31.2.0",
+		"jsdom": "^31.3.0",
 		"tsx": "^4.23.16",
-		"typescript": "^7.0.2",
-		"vite": "^8.4.2",
+		"typescript": "^7.1.2",
+		"vite": "^8.4.4",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1"
+		"wrangler": "^4.176.0"
 	},
 	"pnpm": {
 		"onlyBuiltDependencies": [
